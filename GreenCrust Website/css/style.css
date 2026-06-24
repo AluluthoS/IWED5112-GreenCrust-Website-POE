@@ -1,0 +1,291 @@
+*  {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #f5ead8;
+    color: #2f2418;
+    line-height: 1.6;
+}
+
+#main-title {
+    font-size: 42px;
+    letter-spacing: 2px;
+}
+
+header {
+    background-color: #183d2b;
+    color: #fff8e7;
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 6px solid #b88945;
+}
+
+header h1 {
+    font-size: 42px;
+    letter-spacing: 2px;
+}
+
+nav {
+    background-color: #2f5d3a;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #fff8e7;
+    text-decoration: none;
+    margin: 0 18px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d9b36c;
+    border-bottom: 2px solid #d9b36c;
+}
+
+main {
+    width: 85%;
+    margin: 35px auto;
+    background-color: #fffaf0;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.section-title {
+    color: #183d2b;
+    font-size: 32px;
+    margin-bottom: 18px;
+    border-bottom: 3px solid #b88945;
+    padding-bottom: 8px;
+}
+
+.text {
+    color:#2f5d3a;
+    font-size: 24px;
+    margin: 25px 0 12px;
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
+main img {
+    border: 4px solid #e2c28c;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.18);
+}
+
+main img:first-of-type {
+    max-width: 750px;
+}
+
+.products {
+    padding: 20px;
+    background-color: #f7efdF;
+    border-left: 6px solid #2f5d3a;
+    border-radius: 10px;
+}
+
+.products p b {
+    color: #183d2b;
+    font-size: 20px;
+}
+
+main h3 {
+    background-color: #e8d3aa;
+    padding: 12px;
+    border-left: 6px solid #183d2b;
+    border-radius: 6px;
+}
+
+a {
+    color: #2f5d3a;
+}
+
+a:hover {
+    color: #8a5a22;
+}
+
+strong {
+    color: #183d2b;
+}
+
+footer {
+    background-color: #183d2b;
+    color: #fff8e7;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+footer h2 {
+    color: #fff8e7;
+    border-bottom: none;
+    font-size: 26px;
+}
+
+footer p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #d9b36c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+a[href="forms"],
+a[href="google"],
+a[href="youtube"] {
+    display: inline-block;
+    background-color: #2f5d3a;
+    color: #fff8e7;
+    padding: 10px 18px;
+    margin: 10px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #2f5d3a;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #b88945;
+}
+
+a[href="forms"]:hover,
+a[href="google"]:hover,
+a[href="youtube"]:hover {
+    background-color: #b88945;
+    color: #ffffff;
+}
+
+section,
+main > p {
+    margin-bottom: 20px;
+}
+
+@media screen and (min-width: 900px) {
+    main {
+        max-width: 1100px;
+    }
+
+    .products img {
+        max-width: 650px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+        font-size: 16px;
+    }
+
+    main {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .section-title {
+        font-size: 24px;
+    }
+
+    .text {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+    footer h2 {
+        font-size: 20px;
+    }
+}
+
+.datetime-box {
+    background-color: #f7efdf;
+    border-left: 6px solid #2f5d3a;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.datetime-box h3 {
+    color: #183d2b;
+    margin-bottom: 10px;
+}
+
+.datetime-box p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+form {
+    background-color: #f7efdf;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b88945;
+    border-radius: 5px;
+}
+
+form textarea {
+    height: 120px;
+}
+
+#message {
+    font-weight: bold;
+    margin-top: 15px;
+    color: green;
+}
